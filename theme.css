@@ -3,31 +3,31 @@
   --sn-stylekit-theme-name: sn-theme-red;
   --sn-stylekit-background-color: #171717;
   --sn-stylekit-foreground-color: #ffffff;
-  --sn-stylekit-border-color: #262626;
-  --sn-stylekit-shadow-color: #262626;
+  --sn-stylekit-border-color: #333333;
+  --sn-stylekit-shadow-color: #333333;
   --sn-stylekit-secondary-background-color: #121212;
   --sn-stylekit-secondary-foreground-color: #ffffff;
-  --sn-stylekit-secondary-border-color: #262626;
-  --sn-stylekit-contrast-background-color: #732726;
+  --sn-stylekit-secondary-border-color: #333333;
+  --sn-stylekit-contrast-background-color: #1d1d1d;
   --sn-stylekit-contrast-foreground-color: #ffffff;
-  --sn-stylekit-contrast-border-color: #262626;
-  --sn-stylekit-secondary-contrast-background-color: #732726;
+  --sn-stylekit-contrast-border-color: #333333;
+  --sn-stylekit-secondary-contrast-background-color: #1d1d1d;
   --sn-stylekit-secondary-contrast-foreground-color: #ffffff;
-  --sn-stylekit-secondary-contrast-border-color: #262626;
+  --sn-stylekit-secondary-contrast-border-color: #333333;
   --sn-stylekit-editor-background-color: #171717;
   --sn-stylekit-editor-foreground-color: #b5b5b5;
   --sn-stylekit-paragraph-text-color: #b5b5b5;
-  --sn-stylekit-editor-font-family: "Trebuchet MS", sans-serif;
+  --sn-stylekit-editor-font-family: Georgia, serif;
   --sn-stylekit-general-border-radius: 10px;
-  --sn-stylekit-info-backdrop-color: #732726;
-  --sn-stylekit-input-border-color: #262626;
+  --sn-stylekit-info-backdrop-color: #1d1d1d;
+  --sn-stylekit-input-border-color: #333333;
   --sn-stylekit-input-placeholder-color: #b3b3b3;
   --sn-stylekit-scrollbar-thumb-color: #b3b3b3;
   --sn-stylekit-passive-color-0: #b3b3b3;
   --sn-stylekit-passive-color-1: #b3b3b3;
   --sn-stylekit-passive-color-2: #de4c4a;
-  --sn-stylekit-passive-color-3: #262626;
-  --sn-stylekit-passive-color-4: #732726;
+  --sn-stylekit-passive-color-3: #333333;
+  --sn-stylekit-passive-color-4: #1d1d1d;
   --sn-stylekit-passive-color-5: #171717;
   --sn-stylekit-neutral-color: #b5b5b5;
   --sn-stylekit-neutral-contrast-color: #000000;
@@ -39,7 +39,7 @@
   --sn-stylekit-warning-contrast-color: #000000;
   --sn-stylekit-danger-color: #cc2128;
   --sn-stylekit-danger-contrast-color: #ffffff;
-  --navigation-item-selected-background-color: #732726;
+  --navigation-item-selected-background-color: #1d1d1d;
 }
 
 #blocks-editor, #plain-editor, textarea#note-text-editor {
@@ -47,3 +47,18 @@
   font-size: 16px;
   line-height: 1.7;
 }
+
+/* Custom CSS */
+:root {
+--sn-stylekit-editor-font-family: "Google Sans", sans-serif; 
+}
+
+#notes-scrollable .content-list-item.selected {
+  border-inline-start-color: #de4c4a;
+}
+
+#navigation .tag > .tag-info {
+margin: 5px;
+}
+
+
