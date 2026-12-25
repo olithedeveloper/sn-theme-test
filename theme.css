@@ -76,7 +76,7 @@ padding: 5px;
 
 /* Borda arredonda das opções do painel lateral */
 
-#navigation tag:hover, .tag:active, #navigation .tag.selected, #navigation .tag.is-drag-over, #navigation .root-drop:active, #navigation .root-drop.selected, #navigation .root-drop.is-drag-over {
+#navigation .tag:active, #navigation .tag.selected, #navigation .tag.is-drag-over, #navigation .tag:hover, #navigation .root-drop:active, #navigation .root-drop.selected, #navigation .root-drop.is-drag-over {
   border-radius: 5px;
 }
 
