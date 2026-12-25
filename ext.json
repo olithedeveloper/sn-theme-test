@@ -1,0 +1,18 @@
+{
+  "identifier": "custom.theme.514762e8b5e7eaefe9d40d15",
+  "name": "Sn theme red",
+  "version": "1.0.0",
+  "description": "Sn theme red theme for Standard Notes",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "main": "theme.css",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#de4c4a",
+    "foreground_color": "#000000",
+    "border_color": "#262626"
+  },
+  "url": "https://olithedeveloper.github.io/sn-theme-test/theme.css",
+  "latest_url": "https://olithedeveloper.github.io/sn-theme-test/ext.json",
+  "download_url": "https://olithedeveloper.github.io/sn-theme-test/theme.zip"
+}
