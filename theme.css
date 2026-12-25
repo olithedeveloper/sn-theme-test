@@ -96,3 +96,7 @@ padding: 5px;
 button.tag:hover {
 border-radius: 5px; !important;
 }
+
+div.tag:hover {
+border-radius: 5px; !important;
+}
