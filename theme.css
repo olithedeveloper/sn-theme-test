@@ -63,9 +63,10 @@
 
 /* Espaçamento entre as opções do painel lateral */
 
-#navigation .tag > .tag-info {
+#navigation .tag > .tag-info, #navigation .root-drop > .tag-info {
 margin: 5px;
 }
+
 
 /* Espaçamento interno do painel lateral */
 #navigation, #navigation #navigation-content {
