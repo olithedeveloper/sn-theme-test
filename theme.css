@@ -63,7 +63,7 @@
 
 /* Espaçamento entre as opções do painel lateral */
 
-#navigation .tag > .tag-info {
+#navigation .tag {
 padding: 5px;
 }
 
@@ -85,4 +85,10 @@ padding: 5px;
 .px-4 {
   padding-left: 0rem;
   padding-right: 0rem;
+}
+
+/* Fonte "Views" e "Tags" caixa alta */
+
+#navigation .section-title-bar {
+  text-transform: uppercase;
 }
