@@ -49,21 +49,39 @@
 }
 
 /* Custom CSS */
+/* Fonte personalizada */
+
 :root {
 --sn-stylekit-editor-font-family: "Google Sans", sans-serif; 
 }
+
+/* Linha vertical à esquerda da nota selecionada */
 
 #notes-scrollable .content-list-item.selected {
   border-inline-start-color: #de4c4a;
 }
 
+/* Espaçamento entre as opções do painel lateral */
+
 #navigation .tag > .tag-info {
 margin: 5px;
 }
 
+/* Espaçamento interno do painel lateral */
+#navigation, #navigation #navigation-content {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+/* Borda arredonda das opções do painel lateral */
+
 #navigation .tag:active, #navigation .tag.selected, #navigation .tag.is-drag-over, #navigation .root-drop:active, #navigation .root-drop.selected, #navigation .root-drop.is-drag-over {
-  background-color: rgb(174, 27, 27);
-  margin-left: 10px;
-  margin-right: 10px;
   border-radius: 5px;
+}
+
+/* Caixa de pesquisa do painel lateral sem padding */
+
+.px-4 {
+  padding-left: 0rem;
+  padding-right: 0rem;
 }
