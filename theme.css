@@ -63,12 +63,8 @@
 
 /* Espaçamento entre as opções do painel lateral */
 
-#navigation button.tag {
+#navigation .tag, #navigation .root-drop {
   margin: 10px;
-}
-
-div.tag {
-  margin: 10px !important;
 }
 
 
