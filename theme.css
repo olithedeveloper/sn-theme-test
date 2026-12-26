@@ -63,7 +63,7 @@
 
 /* Espaçamento entre as opções do painel lateral */
 
-#navigation .tag, #navigation .root-drop {
+#navigation .tag {
 margin-top: 3px;
 margin-bottom: 3px;
 }
@@ -83,6 +83,10 @@ margin-bottom: 3px;
 
 /* Caixa de pesquisa do painel lateral sem padding */
 
+.px-4 {
+  padding-left: 0rem;
+  padding-right: 0rem;
+}
 
 /* Fonte "Views" e "Tags" caixa alta */
 
