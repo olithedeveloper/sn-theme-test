@@ -203,3 +203,24 @@ box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0p
 #items-column .content-list-item .border-b {
 border-bottom-width: 0px;
 }
+
+/* Painel lateral mais moderno */
+
+#navigation {
+  background-color: var(--navigation-column-background-color);
+  margin: 10px;
+  border-radius: 10px;
+  border: 1px solid #333333;
+}
+
+#items-column {
+  margin: 10px;
+  border-radius: 10px;
+  border: 1px solid #333333;
+}
+
+#editor-column {
+  margin: 10px;
+  border-radius: 10px;
+  border: 1px solid #333333;
+}
