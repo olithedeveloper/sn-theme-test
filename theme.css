@@ -164,5 +164,9 @@ border-radius: 5px; !important;
 /*TESTE*/
 
 #navigation .tag.selected {
+<<<<<<< HEAD
   box-shadow: inset 2px 0 0 #de4c4a;;
+=======
+  box-shadow: inset 2px 0 0 #ff9bc7;
+>>>>>>> 423afdb488bec7cff775a0e14ebf90ca67916953
 }
