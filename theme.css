@@ -103,3 +103,9 @@ border-radius: 5px; !important;
 div.tag:hover {
 border-radius: 5px; !important;
 }
+
+/**TESTE/
+
+#navigation .tag.selected {
+  box-shadow: inset 2px 0 0 #ff9bc7;
+}
