@@ -195,3 +195,8 @@ margin-top: 15px;
 margin-bottom: 15px;
 border: solid 1px #333;
 }
+
+/* Tirar linha que separa as notas */
+#items-column .content-list-item .border-b {
+border-bottom-width: 0px;
+}
