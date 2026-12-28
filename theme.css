@@ -172,8 +172,7 @@ border-radius: 5px; !important;
 /* Espaçamento interno da lista de notas */
 
 #items-column .infinite-scroll {
-  padding-left: 10px;
-  padding-right: 10px;
+  padding: 10px;
 }
 
 /* Cantos arredondados da nota selecionada */
@@ -187,3 +186,12 @@ border-radius: 5px; !important;
 #items-column .content-list-item:hover {
     border-radius: 10px;
   }
+
+/*Linha em volta de cada nota da lista */
+
+#items-column .content-list-item {
+border-radius: 10px;
+margin-top: 15px;
+margin-bottom: 15px;
+border: solid 1px #333;
+}
