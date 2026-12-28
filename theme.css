@@ -114,15 +114,15 @@
 
 /* Espaçamento entre as opções do painel lateral */
 
-#navigation .tag {
-margin-top: 3px;
-margin-bottom: 3px;
-padding: 10px;
+#navigation button.tag {
+margin-top: 10px;
+margin-bottom: 10px;
+padding: 5px;
 }
 
 #navigation div.tag {
 margin-top: 10px !important;
-margin-bottom: 10px !important;
+margin-bottom: 5px !important;
 }
 
 /* Espaçamento interno do painel lateral */
@@ -163,10 +163,27 @@ border-radius: 5px; !important;
 
 /*TESTE*/
 
+/* Linha à esquerda quando uma opção do painel lateral é selecionada */
+
 #navigation .tag.selected {
-<<<<<<< HEAD
   box-shadow: inset 2px 0 0 #de4c4a;;
-=======
-  box-shadow: inset 2px 0 0 #ff9bc7;
->>>>>>> 423afdb488bec7cff775a0e14ebf90ca67916953
 }
+
+/* Espaçamento interno da lista de notas */
+
+#items-column .infinite-scroll {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+/* Cantos arredondados da nota selecionada */
+
+#items-column .content-list-item.selected {
+  border-radius: 10px;
+}
+
+/* Cantos arredondados da nota quando faz hover */
+
+#items-column .content-list-item:hover {
+    border-radius: 10px;
+  }
