@@ -234,6 +234,12 @@ border-bottom-width: 0px;
 }
 
 
+/* Top do menu de opções fica sem arredondamento*/
+
+.leading-6 {
+  border-radius: 0px;
+}
+
 /* Menu botão esquerdo espaçamento */
 
 @media (min-width: 768px) {
