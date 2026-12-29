@@ -282,9 +282,12 @@ border-bottom-width: 0px;
 
 /* Desativar "WIDTH" 100% no celular */
 
+@media screen and (max-width: 768px) {
 .w-full {
   width: 0%;
 }
+}
+
 
 /*Menu de navegação centralizado e flutuante no celular*/
 
