@@ -322,6 +322,11 @@ preferences-menu-item:hover {
   border-radius: 10px;
 }
 
+/* Arredondamento do menu de seleção das preferências */
+
+.py-1\.5 {
+  border-radius: 10px;
+}
 
 
 
