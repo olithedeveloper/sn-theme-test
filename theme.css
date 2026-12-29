@@ -280,12 +280,6 @@ border-bottom-width: 0px;
   border: 1px solid #333333;
 }
 
-/* Desativar "WIDTH" 100% no celular */
-
-.w-full {
-  width: auto;
-}
-
 
 
 
