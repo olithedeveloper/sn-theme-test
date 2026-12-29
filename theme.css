@@ -221,6 +221,13 @@ border-radius: 5px; !important;
   box-shadow: inset 2px 0 0 #de4c4a;;
 }
 
+/* Cor referente ao número de notas de cada lista */
+
+#navigation .tag.selected > .tag-info .count {
+color: #de4c4a;
+}
+
+
 /* Espaçamento interno da lista de notas */
 
 #items-column .infinite-scroll {
@@ -286,12 +293,31 @@ border-bottom-width: 0px;
 }
 }
 
-/* Menus de opções no celular */
+/* Menu de preferências arredondamento */
+
+preferences-menu-item.selected {
+  background-color: var(--preferences-navigation-selected-background-color);
+  border-radius: 10px;
+}
+
+preferences-menu-item:hover {
+  background-color: var(--preferences-navigation-selected-background-color);
+  border-radius: 10px;
+}
+
+.p-6 {
+  border-radius: 10px;
+}
+
+/* CELULAR */
+
+/* Fundo do background no menu de opções */
 
 .bg-default {
   background-color: #1d1d1d;
 }
 
+/* Cantos arredendados no menu de opções */
 .rounded-md {
   border-radius: 10px;
 }
