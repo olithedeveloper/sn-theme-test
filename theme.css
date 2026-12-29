@@ -297,29 +297,4 @@ border-bottom-width: 0px;
   border-radius: 10px;
 }
 
-/*Menu de opções flutuante no desktop */
 
-#footer-bar {
-    position: fixed;
-    bottom: 15px;
-    left: 15px;
-    width: unset;
-    border-radius: 8px;
-    padding: 0;
-    max-width: calc(100vw - 30px);
-
-    div:empty {
-      display: none;
-    }
-  }
-}
-
-/*Título da seção e barra de pesquisa troca de posição */
-
-.app #items-column.section .section-title-bar-header {
-  padding-top: 12px;
-}
-
-.app #items-column.section .section-title-bar div[role="search"] {
-  padding-top: 3px;
-}
