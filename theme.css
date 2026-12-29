@@ -245,11 +245,11 @@ border-bottom-width: 0px;
 /* Menu de preferências arredondamento */
 
 .preferences-menu-item.selected {
-  border-radius: 10px;
+  border-radius: 50px;
 }
 
 .preferences-menu-item:hover {
-  border-radius: 10px;
+  border-radius: 50px;
 }
 
 .p-6 {
