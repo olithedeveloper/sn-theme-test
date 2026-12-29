@@ -1,16 +1,16 @@
 {
   "identifier": "custom.theme.514762e8b5e7eaefe9d40d15",
-  "name": "Goku e rei",
-  "version": "1.0.1",
-  "description": "Goku e rei theme for Standard Notes",
+  "name": "Tema de teste 1",
+  "version": "1.0.0",
+  "description": "Tema de teste 1 theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
   "dock_icon": {
     "type": "circle",
-    "background_color": "#ff9bc7",
-    "foreground_color": "#000000",
-    "border_color": "#56394e"
+    "background_color": "#00664e",
+    "foreground_color": "#ffffff",
+    "border_color": "#c4d9ca"
   },
   "url": "https://olithedeveloper.github.io/sn-theme-test/theme.css",
   "latest_url": "https://olithedeveloper.github.io/sn-theme-test/ext.json",
