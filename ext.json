@@ -1,8 +1,8 @@
 {
   "identifier": "custom.theme.514762e8b5e7eaefe9d40d15",
-  "name": "My theme",
+  "name": "Outro tema",
   "version": "1.0.0",
-  "description": "My theme theme for Standard Notes",
+  "description": "Outro tema theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
