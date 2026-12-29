@@ -1,16 +1,16 @@
 {
   "identifier": "custom.theme.514762e8b5e7eaefe9d40d15",
-  "name": "Tema de teste 2",
-  "version": "1.0.0",
-  "description": "Tema de teste 2 theme for Standard Notes",
+  "name": "Tema de teste 3",
+  "version": "1.0.1",
+  "description": "Tema de teste 3 theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
   "dock_icon": {
     "type": "circle",
-    "background_color": "#5037b6",
-    "foreground_color": "#ffffff",
-    "border_color": "#cbd2e4"
+    "background_color": "#ff9bc7",
+    "foreground_color": "#000000",
+    "border_color": "#56394e"
   },
   "url": "https://olithedeveloper.github.io/sn-theme-test/theme.css",
   "latest_url": "https://olithedeveloper.github.io/sn-theme-test/ext.json",

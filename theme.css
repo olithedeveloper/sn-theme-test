@@ -1,45 +1,45 @@
 :root {
-  --sn-stylekit-theme-type: light;
-  --sn-stylekit-theme-name: tema-de-teste-2;
-  --sn-stylekit-background-color: #fafbff;
-  --sn-stylekit-foreground-color: #20253d;
-  --sn-stylekit-border-color: #cbd2e4;
-  --sn-stylekit-shadow-color: #cbd2e4;
-  --sn-stylekit-secondary-background-color: #ebeff8;
-  --sn-stylekit-secondary-foreground-color: #20253d;
-  --sn-stylekit-secondary-border-color: #cbd2e4;
-  --sn-stylekit-contrast-background-color: #d4d3ee;
-  --sn-stylekit-contrast-foreground-color: #20253d;
-  --sn-stylekit-contrast-border-color: #cbd2e4;
-  --sn-stylekit-secondary-contrast-background-color: #d4d3ee;
-  --sn-stylekit-secondary-contrast-foreground-color: #20253d;
-  --sn-stylekit-secondary-contrast-border-color: #cbd2e4;
-  --sn-stylekit-editor-background-color: #fafbff;
-  --sn-stylekit-editor-foreground-color: #363b54;
-  --sn-stylekit-paragraph-text-color: #363b54;
+  --sn-stylekit-theme-type: dark;
+  --sn-stylekit-theme-name: tema-de-teste-3;
+  --sn-stylekit-background-color: #291b29;
+  --sn-stylekit-foreground-color: #fff2fb;
+  --sn-stylekit-border-color: #56394e;
+  --sn-stylekit-shadow-color: #56394e;
+  --sn-stylekit-secondary-background-color: #201520;
+  --sn-stylekit-secondary-foreground-color: #fff2fb;
+  --sn-stylekit-secondary-border-color: #56394e;
+  --sn-stylekit-contrast-background-color: #412939;
+  --sn-stylekit-contrast-foreground-color: #fff2fb;
+  --sn-stylekit-contrast-border-color: #56394e;
+  --sn-stylekit-secondary-contrast-background-color: #412939;
+  --sn-stylekit-secondary-contrast-foreground-color: #fff2fb;
+  --sn-stylekit-secondary-contrast-border-color: #56394e;
+  --sn-stylekit-editor-background-color: #291b29;
+  --sn-stylekit-editor-foreground-color: #ead4e4;
+  --sn-stylekit-paragraph-text-color: #ead4e4;
   --sn-stylekit-editor-font-family: system-ui, sans-serif;
   --sn-stylekit-general-border-radius: 5px;
-  --sn-stylekit-info-backdrop-color: #d4d3ee;
-  --sn-stylekit-input-border-color: #cbd2e4;
-  --sn-stylekit-input-placeholder-color: #61657a;
-  --sn-stylekit-scrollbar-thumb-color: #61657a;
-  --sn-stylekit-passive-color-0: #61657a;
-  --sn-stylekit-passive-color-1: #61657a;
-  --sn-stylekit-passive-color-2: #5037b6;
-  --sn-stylekit-passive-color-3: #cbd2e4;
-  --sn-stylekit-passive-color-4: #d4d3ee;
-  --sn-stylekit-passive-color-5: #fafbff;
-  --sn-stylekit-neutral-color: #363b54;
-  --sn-stylekit-neutral-contrast-color: #ffffff;
-  --sn-stylekit-info-color: #5037b6;
-  --sn-stylekit-info-contrast-color: #ffffff;
-  --sn-stylekit-success-color: #15754e;
-  --sn-stylekit-success-contrast-color: #ffffff;
-  --sn-stylekit-warning-color: #995304;
-  --sn-stylekit-warning-contrast-color: #ffffff;
-  --sn-stylekit-danger-color: #b3263b;
-  --sn-stylekit-danger-contrast-color: #ffffff;
-  --navigation-item-selected-background-color: #d4d3ee;
+  --sn-stylekit-info-backdrop-color: #412939;
+  --sn-stylekit-input-border-color: #56394e;
+  --sn-stylekit-input-placeholder-color: #c0abbb;
+  --sn-stylekit-scrollbar-thumb-color: #c0abbb;
+  --sn-stylekit-passive-color-0: #c0abbb;
+  --sn-stylekit-passive-color-1: #c0abbb;
+  --sn-stylekit-passive-color-2: #ff9bc7;
+  --sn-stylekit-passive-color-3: #56394e;
+  --sn-stylekit-passive-color-4: #412939;
+  --sn-stylekit-passive-color-5: #291b29;
+  --sn-stylekit-neutral-color: #ead4e4;
+  --sn-stylekit-neutral-contrast-color: #000000;
+  --sn-stylekit-info-color: #ff9bc7;
+  --sn-stylekit-info-contrast-color: #000000;
+  --sn-stylekit-success-color: #73dbab;
+  --sn-stylekit-success-contrast-color: #000000;
+  --sn-stylekit-warning-color: #ffc071;
+  --sn-stylekit-warning-contrast-color: #000000;
+  --sn-stylekit-danger-color: #ff8787;
+  --sn-stylekit-danger-contrast-color: #000000;
+  --navigation-item-selected-background-color: #412939;
 }
 
 #blocks-editor, #plain-editor, textarea#note-text-editor {
@@ -63,19 +63,15 @@
 
 /* Espaçamento entre as opções do painel*/
 
-#navigation button.tag {
+#navigation .tag {
     margin-top: 5px;
     margin-bottom: 5px;
-    padding: 5px;
-}
-
-#navigation div.tag {
-    margin-top: 5px !important;
-    margin-bottom: 5px !important;
-    padding: 5px !important;
+    padding-top: 5px;
+    padding-bottom: 5px;
 }
 
 /* Espaçamento interno do painel*/
+
 #navigation,
 #navigation #navigation-content {
     padding-left: 5px;
@@ -129,6 +125,16 @@ button.tag:hover {
 
 div.tag:hover {
     border-radius: 5px !important;
+}
+
+/* Mudança do cursor para "Ponteiro" nas subtags */
+
+.cursor-s-resize {
+  cursor: pointer;
+}
+
+.cursor-n-resize {
+  cursor: pointer;
 }
 
 /* --------------------------------------------------------------- */
@@ -231,12 +237,13 @@ div.tag:hover {
 
     /* Cor do background no menu de opções */
 
-.bg-default {
+    .bg-default {
         background-color: #1d1d1d;
         /* insira sua cor personalizada aqui */
     }
 
     /* Cantos arredendados no menu de opções */
+
     .rounded-md {
         border-radius: 10px;
     }
