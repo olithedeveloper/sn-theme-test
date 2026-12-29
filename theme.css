@@ -286,9 +286,15 @@ border-bottom-width: 0px;
 }
 }
 
+/* Menus de opções no celular */
 
+.bg-default {
+  background-color: #1d1d1d;
+}
 
-
+.rounded-md {
+  border-radius: 10px;
+}
 
 
 
