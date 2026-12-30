@@ -1,16 +1,16 @@
 {
   "identifier": "custom.theme.514762e8b5e7eaefe9d40d15",
-  "name": "Tema Blank",
-  "version": "1.0.0",
-  "description": "Tema Blank theme for Standard Notes",
+  "name": "Darth Notes",
+  "version": "1.0.7",
+  "description": "Darth Notes theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
   "dock_icon": {
     "type": "circle",
-    "background_color": "#086dd6",
-    "foreground_color": "#ffffff",
-    "border_color": "#dfe1e4"
+    "background_color": "#ffac95",
+    "foreground_color": "#000000",
+    "border_color": "#3e445c"
   },
   "url": "https://olithedeveloper.github.io/sn-theme-test/theme.css",
   "latest_url": "https://olithedeveloper.github.io/sn-theme-test/ext.json",
