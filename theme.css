@@ -100,7 +100,13 @@ textarea#note-text-editor {
     /* insira sua cor personalizada aqui */
 }
 
-/* Esconder opções indesejadas no painel */
+/* Esconde a opção de "Notas favoritas" */
+
+#navigation-content > section:first-of-type > div[tabindex="-1"] > button:nth-of-type(3) {
+    display: none !important;
+}
+
+/* Esconde a opção de "Notas arquivadas" */
 
 #navigation-content > section:first-of-type > div[tabindex="-1"] > button:nth-of-type(4) {
     display: none !important;
