@@ -102,8 +102,8 @@ textarea#note-text-editor {
 
 /* Esconder opções indesejadas no painel */
 
-section > button:nth-of-type(4) {
-    display: none;
+#navigation-content > section:first-of-type > div[tabindex="-1"] > button:nth-of-type(4) {
+    display: none !important;
 }
 
 /* Caixa de pesquisa do painel sem espaçamento */
