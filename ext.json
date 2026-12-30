@@ -1,8 +1,8 @@
 {
   "identifier": "custom.theme.514762e8b5e7eaefe9d40d15",
-  "name": "Tema branco",
-  "version": "1.0.5",
-  "description": "Tema branco theme for Standard Notes",
+  "name": "Tema Blank",
+  "version": "1.0.0",
+  "description": "Tema Blank theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
