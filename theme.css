@@ -211,27 +211,27 @@ div.tag:hover {
     /* Painel esquerdo com espaçamento e bordas arredondadas */
 
     #navigation {
-        margin: 10px;
-        border-radius: 10px;
-        border: 1px solid #333333;
+        margin: 10px !important;
+        border-radius: 10px !important;
+        border: 1px solid #333333 !important;
         /* insira sua cor personalizada aqui */
     }
 
     /* Painel central com espaçamento e bordas arredondadas */
 
     #items-column {
-        margin: 10px;
-        border-radius: 10px;
-        border: 1px solid #333333;
+        margin: 10px !important;
+        border-radius: 10px !important;
+        border: 1px solid #333333 !important;
         /* insira sua cor personalizada aqui */
     }
 
     /* Painel do editor de notas com espaçamento e bordas arredondadas */
 
     #editor-column {
-        margin: 10px;
-        border-radius: 10px;
-        border: 1px solid #333333;
+        margin: 10px !important;
+        border-radius: 10px !important;
+        border: 1px solid #333333 !important;
         /* insira sua cor personalizada aqui */
     }
 }
