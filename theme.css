@@ -63,8 +63,8 @@ textarea#note-text-editor {
 #navigation .tag {
     margin-top: 5px;
     margin-bottom: 5px;
-    padding-top: 5px;
-    padding-bottom: 5px;
+    padding-top: 3px;
+    padding-bottom: 3px;
 }
 
 /* Espaçamento interno do painel*/
@@ -98,6 +98,12 @@ textarea#note-text-editor {
 #navigation .tag.selected>.tag-info .count {
     color: #de4c4a;
     /* insira sua cor personalizada aqui */
+}
+
+/* Esconder opções indesejadas no painel */
+
+section > button:nth-of-type(4) {
+    display: none;
 }
 
 /* Caixa de pesquisa do painel sem espaçamento */
