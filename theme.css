@@ -257,6 +257,8 @@ div.tag:hover {
 
 /* 4 - PERSONALIZAÇÕES DA VERSÃO PARA DESKTOP */
 
+@media screen and (min-width: 768px) {
+
     /* Painel esquerdo com espaçamento e bordas arredondadas */
 
     #navigation {
@@ -286,6 +288,7 @@ div.tag:hover {
         border: 1px solid #333333 !important;
         /* insira sua cor personalizada aqui */
     }
+}
 
 /* --------------------------------------------------------------- */
 
