@@ -1,8 +1,8 @@
 {
   "identifier": "custom.theme.514762e8b5e7eaefe9d40d15",
-  "name": "Darth Notes",
-  "version": "1.0.7",
-  "description": "Darth Notes theme for Standard Notes",
+  "name": "VaderNotes",
+  "version": "1.0.0",
+  "description": "VaderNotes theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
