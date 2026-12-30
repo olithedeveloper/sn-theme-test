@@ -102,12 +102,10 @@ textarea#note-text-editor {
 
 /* Caixa de pesquisa do painel sem espaçamento */
 
-/* @media screen and (min-width: 768px) {
-    #navigation-content div.px-4 {
-        padding-left: 0rem;
-        padding-right: 0rem;
-    }
-} */
+#navigation-content div.px-4 {
+    padding-left: 0rem;
+    padding-right: 0rem;    
+}
 
 /* Fonte "Views" e "Tags" em caixa alta */
 
