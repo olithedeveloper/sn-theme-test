@@ -1,45 +1,45 @@
 :root {
-  --sn-stylekit-theme-type: light;
-  --sn-stylekit-theme-name: skyred;
-  --sn-stylekit-background-color: #ffffff;
-  --sn-stylekit-foreground-color: #19191c;
-  --sn-stylekit-border-color: #dfe1e4;
-  --sn-stylekit-shadow-color: #dfe1e4;
-  --sn-stylekit-secondary-background-color: #eeeff1;
-  --sn-stylekit-secondary-foreground-color: #19191c;
-  --sn-stylekit-secondary-border-color: #dfe1e4;
-  --sn-stylekit-contrast-background-color: #fdfdfd;
-  --sn-stylekit-contrast-foreground-color: #19191c;
-  --sn-stylekit-contrast-border-color: #dfe1e4;
-  --sn-stylekit-secondary-contrast-background-color: #fdfdfd;
-  --sn-stylekit-secondary-contrast-foreground-color: #19191c;
-  --sn-stylekit-secondary-contrast-border-color: #dfe1e4;
-  --sn-stylekit-editor-background-color: #ffffff;
-  --sn-stylekit-editor-foreground-color: #454545;
-  --sn-stylekit-paragraph-text-color: #454545;
-  --sn-stylekit-editor-font-family: system-ui, sans-serif;
-  --sn-stylekit-general-border-radius: 18px;
-  --sn-stylekit-info-backdrop-color: #fdfdfd;
-  --sn-stylekit-input-border-color: #dfe1e4;
-  --sn-stylekit-input-placeholder-color: #72767e;
-  --sn-stylekit-scrollbar-thumb-color: #72767e;
-  --sn-stylekit-passive-color-0: #72767e;
-  --sn-stylekit-passive-color-1: #72767e;
-  --sn-stylekit-passive-color-2: #086dd6;
-  --sn-stylekit-passive-color-3: #dfe1e4;
-  --sn-stylekit-passive-color-4: #fdfdfd;
-  --sn-stylekit-passive-color-5: #d6d6d6;
-  --sn-stylekit-neutral-color: #454545;
-  --sn-stylekit-neutral-contrast-color: #ffffff;
-  --sn-stylekit-info-color: #086dd6;
-  --sn-stylekit-info-contrast-color: #ffffff;
-  --sn-stylekit-success-color: #007662;
-  --sn-stylekit-success-contrast-color: #ffffff;
-  --sn-stylekit-warning-color: #ebad00;
+  --sn-stylekit-theme-type: dark;
+  --sn-stylekit-theme-name: green-aquatic;
+  --sn-stylekit-background-color: #10252b;
+  --sn-stylekit-foreground-color: #e8fbff;
+  --sn-stylekit-border-color: #33545e;
+  --sn-stylekit-shadow-color: #33545e;
+  --sn-stylekit-secondary-background-color: #0b1b22;
+  --sn-stylekit-secondary-foreground-color: #e8fbff;
+  --sn-stylekit-secondary-border-color: #33545e;
+  --sn-stylekit-contrast-background-color: #193842;
+  --sn-stylekit-contrast-foreground-color: #e8fbff;
+  --sn-stylekit-contrast-border-color: #33545e;
+  --sn-stylekit-secondary-contrast-background-color: #193842;
+  --sn-stylekit-secondary-contrast-foreground-color: #e8fbff;
+  --sn-stylekit-secondary-contrast-border-color: #33545e;
+  --sn-stylekit-editor-background-color: #10252b;
+  --sn-stylekit-editor-foreground-color: #cee5ea;
+  --sn-stylekit-paragraph-text-color: #cee5ea;
+  --sn-stylekit-editor-font-family: ui-monospace, "Courier New", monospace;
+  --sn-stylekit-general-border-radius: 15px;
+  --sn-stylekit-info-backdrop-color: #193842;
+  --sn-stylekit-input-border-color: #33545e;
+  --sn-stylekit-input-placeholder-color: #a4bbc0;
+  --sn-stylekit-scrollbar-thumb-color: #a4bbc0;
+  --sn-stylekit-passive-color-0: #a4bbc0;
+  --sn-stylekit-passive-color-1: #a4bbc0;
+  --sn-stylekit-passive-color-2: #67def4;
+  --sn-stylekit-passive-color-3: #33545e;
+  --sn-stylekit-passive-color-4: #193842;
+  --sn-stylekit-passive-color-5: #36484d;
+  --sn-stylekit-neutral-color: #cee5ea;
+  --sn-stylekit-neutral-contrast-color: #000000;
+  --sn-stylekit-info-color: #67def4;
+  --sn-stylekit-info-contrast-color: #000000;
+  --sn-stylekit-success-color: #73dbab;
+  --sn-stylekit-success-contrast-color: #000000;
+  --sn-stylekit-warning-color: #ffc071;
   --sn-stylekit-warning-contrast-color: #000000;
-  --sn-stylekit-danger-color: #cc2128;
-  --sn-stylekit-danger-contrast-color: #ffffff;
-  --navigation-item-selected-background-color: #fdfdfd;
+  --sn-stylekit-danger-color: #ff8787;
+  --sn-stylekit-danger-contrast-color: #000000;
+  --navigation-item-selected-background-color: #193842;
 }
 
 .content-list-item.selected {
@@ -49,67 +49,20 @@
 #blocks-editor, #plain-editor, textarea#note-text-editor {
   font-family: var(--sn-stylekit-editor-font-family);
   font-size: 14px;
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 /* Custom CSS */
-:root {
-    --sn-stylekit-theme-type: dark;
-    --sn-stylekit-theme-name: sn-theme-red;
-    --sn-stylekit-background-color: #171717;
-    --sn-stylekit-foreground-color: #ffffff;
-    --sn-stylekit-border-color: #333333;
-    --sn-stylekit-shadow-color: #333333;
-    --sn-stylekit-secondary-background-color: #121212;
-    --sn-stylekit-secondary-foreground-color: #ffffff;
-    --sn-stylekit-secondary-border-color: #333333;
-    --sn-stylekit-contrast-background-color: #1d1d1d;
-    --sn-stylekit-contrast-foreground-color: #ffffff;
-    --sn-stylekit-contrast-border-color: #333333;
-    --sn-stylekit-secondary-contrast-background-color: #1d1d1d;
-    --sn-stylekit-secondary-contrast-foreground-color: #ffffff;
-    --sn-stylekit-secondary-contrast-border-color: #333333;
-    --sn-stylekit-editor-background-color: #171717;
-    --sn-stylekit-editor-foreground-color: #b5b5b5;
-    --sn-stylekit-paragraph-text-color: #b5b5b5;
-    --sn-stylekit-editor-font-family: ui-monospace, "Courier New", monospace;
-    --sn-stylekit-general-border-radius: 15px;
-    --sn-stylekit-info-backdrop-color: #1d1d1d;
-    --sn-stylekit-input-border-color: #333333;
-    --sn-stylekit-input-placeholder-color: #b3b3b3;
-    --sn-stylekit-scrollbar-thumb-color: #b3b3b3;
-    --sn-stylekit-passive-color-0: #b3b3b3;
-    --sn-stylekit-passive-color-1: #b3b3b3;
-    --sn-stylekit-passive-color-2: #de4c4a;
-    --sn-stylekit-passive-color-3: #333333;
-    --sn-stylekit-passive-color-4: #1d1d1d;
-    --sn-stylekit-passive-color-5: #171717;
-    --sn-stylekit-neutral-color: #b5b5b5;
-    --sn-stylekit-neutral-contrast-color: #000000;
-    --sn-stylekit-info-color: #de4c4a;
-    --sn-stylekit-info-contrast-color: #000000;
-    --sn-stylekit-success-color: #007662;
-    --sn-stylekit-success-contrast-color: #ffffff;
-    --sn-stylekit-warning-color: #ebad00;
-    --sn-stylekit-warning-contrast-color: #000000;
-    --sn-stylekit-danger-color: #cc2128;
-    --sn-stylekit-danger-contrast-color: #ffffff;
-    --navigation-item-selected-background-color: #1d1d1d;
-}
-
-#blocks-editor,
-#plain-editor,
-textarea#note-text-editor {
-    font-family: var(--sn-stylekit-editor-font-family);
-    font-size: 16px;
-    line-height: 1.7;
-}
-
-/* --------------------------------------------------------------- */
-
 /* CONFIGURAÇÕES PERSONALIZADAS */
 
 /* 1 - PAINEL ESQUERDO */
+
+/* Espaçamento interno do painel*/
+
+#navigation {
+    padding-left: 5px;
+    padding-right: 5px;
+}
 
 /* Espaçamento entre as opções do painel*/
 
@@ -118,14 +71,6 @@ textarea#note-text-editor {
     margin-bottom: 5px;
     padding-top: 3px;
     padding-bottom: 3px;
-}
-
-/* Espaçamento interno do painel*/
-
-#navigation,
-#navigation #navigation-content {
-    padding-left: 5px;
-    padding-right: 5px;
 }
 
 /* Borda arredondada das opções do painel*/
@@ -139,17 +84,17 @@ textarea#note-text-editor {
     border-radius: 15px;
 }
 
-/* Linha à esquerda quando uma opção do painel é selecionada */
+/* Borda quando uma opção do painel é selecionada */
 
 #navigation .tag.selected {
- border: 2px solid #de4c4a;
+    border: 2px solid var(--sn-stylekit-passive-color-2);
     /* insira sua cor personalizada aqui */
 }
 
 /* Cor referente ao número de notas de cada lista */
 
 #navigation .tag.selected>.tag-info .count {
-    color: #de4c4a;
+    color: var(--sn-stylekit-passive-color-2);
     /* insira sua cor personalizada aqui */
 }
 
@@ -165,14 +110,14 @@ textarea#note-text-editor {
     display: none !important;
 }
 
-/* Caixa de pesquisa do painel sem espaçamento (apenas no desktop)*/
+/* Caixa de pesquisa do painel sem espaçamento */
 
 #navigation-content div.px-4 {
     padding-left: 0rem;
     padding-right: 0rem;
 }
 
-/* Fonte "Views" e "Tags" em caixa alta */
+/* Fonte dos textos identificados como "Views" e "Tags" em caixa alta */
 
 #navigation .section-title-bar {
     text-transform: uppercase;
@@ -181,10 +126,12 @@ textarea#note-text-editor {
 /* Hover sobre as "Views" e "Tags" para ficar com cantos arredondados */
 
 button.tag:hover {
+    border: 2px solid var(--sn-stylekit-contrast-background-color); 
     border-radius: 15px !important;
 }
 
 div.tag:hover {
+    border: 2px solid var(--sn-stylekit-contrast-background-color);
     border-radius: 15px !important;
 }
 
@@ -208,14 +155,24 @@ div.tag:hover {
     padding: 10px;
 }
 
-/* Linha vertical à esquerda da nota selecionada */
+/* Borda ao redor de cada nota da lista */
 
-#notes-scrollable .content-list-item.selected {
-    border: 2px solid #de4c4a;
+#items-column .content-list-item {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid var(--sn-stylekit-border-color);
+    border-radius: 15px;
     /* insira sua cor personalizada aqui */
 }
 
-/* Cantos arredondados da nota selecionada */
+/* Borda em volta da nota selecionada */
+
+#notes-scrollable .content-list-item.selected {
+    border: 2px solid var(--sn-stylekit-passive-color-2);
+    /* insira sua cor personalizada aqui */
+}
+
+/* Cantos arredondados na nota selecionada */
 
 #items-column .content-list-item.selected {
     border-radius: 15px;
@@ -225,16 +182,6 @@ div.tag:hover {
 
 #items-column .content-list-item:hover {
     border-radius: 15px;
-}
-
-/*Linha em volta de cada nota da lista */
-
-#items-column .content-list-item {
-    margin-top: 10px;
-    margin-bottom: 10px;
-    border: 1px solid #333;
-    border-radius: 15px;
-    /* insira sua cor personalizada aqui */
 }
 
 /* Retirar linha que separa cada nota da lista */
@@ -251,7 +198,7 @@ div.tag:hover {
 
 .editor-content,
 #editor-content {
-    color: #cc2128;
+    color: var(--sn-stylekit-passive-color-2);
     /* insira sua cor personalizada aqui */
 }
 
@@ -267,7 +214,7 @@ div.tag:hover {
         margin: 5px !important;
         height: auto !important;
         border-radius: 15px !important;
-        border: 1px solid #333333 !important;
+        border: 1px solid var(--sn-stylekit-border-color) !important;
         /* insira sua cor personalizada aqui */
     }
 
@@ -277,7 +224,7 @@ div.tag:hover {
         margin: 5px !important;
         height: auto !important;
         border-radius: 15px !important;
-        border: 1px solid #333333 !important;
+        border: 1px solid var(--sn-stylekit-border-color) !important;
         /* insira sua cor personalizada aqui */
     }
 
@@ -287,18 +234,7 @@ div.tag:hover {
         margin: 5px !important;
         height: auto !important;
         border-radius: 15px !important;
-        border: 1px solid #333333 !important;
+        border: 1px solid var(--sn-stylekit-border-color) !important;
         /* insira sua cor personalizada aqui */
     }
 }
-
-
-/* Floating Cards */
-#items-column .content-list-item {
-  box-sizing: border-box;
-  width: calc(100% - 16px);
-  margin: 6px 8px;
-  border-radius: 15px;
-  box-shadow: 0 2px 6px #0002, 0 0 0 1px color-mix(in srgb, var(--sn-stylekit-editor-foreground-color, #888) 12%, transparent);
-}
-#items-column .content-list-item::after { display: none; }
