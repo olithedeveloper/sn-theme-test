@@ -1,8 +1,8 @@
 {
   "identifier": "custom.theme.514762e8b5e7eaefe9d40d15",
-  "name": "Anakinotes",
+  "name": "SkyRed",
   "version": "1.0.0",
-  "description": "Anakinotes theme for Standard Notes",
+  "description": "SkyRed theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
