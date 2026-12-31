@@ -1,16 +1,16 @@
 {
   "identifier": "custom.theme.514762e8b5e7eaefe9d40d15",
-  "name": "Green Aquatic",
+  "name": "Bramble Welcome",
   "version": "1.0.0",
-  "description": "Green Aquatic theme for Standard Notes",
+  "description": "Bramble Welcome theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
   "dock_icon": {
     "type": "circle",
-    "background_color": "#67def4",
+    "background_color": "#ff9bc7",
     "foreground_color": "#000000",
-    "border_color": "#33545e"
+    "border_color": "#56394e"
   },
   "url": "https://olithedeveloper.github.io/sn-theme-test/theme.css",
   "latest_url": "https://olithedeveloper.github.io/sn-theme-test/ext.json",
