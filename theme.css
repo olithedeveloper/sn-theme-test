@@ -57,14 +57,33 @@
 
 /* 1 - PAINEL ESQUERDO */
 
-/* Espaçamento interno do painel*/
+/* Espaçamento interno do painel */
 
 #navigation #navigation-content {
     padding-left: 10px;
     padding-right: 10px;
 }
 
-/* Espaçamento entre as opções do painel*/
+/* Caixa de pesquisa sem espaçamento interno */
+
+#navigation-content div.px-4 {
+    padding-left: 0rem;
+    padding-right: 0rem;
+}
+
+/* Cantos arredondados da caixa de pesquisa */
+
+#navigation-content div.px-1 {
+    border-radius: 10px;
+}
+
+/* Esconde a borda que fica visível abaixo da barra de pesquisa */
+
+.after\:border-b::after {
+    border-bottom-width: 0px;
+}
+
+/* Preenchimento e espaçamento entre as opções do painel*/
 
 #navigation .tag {
     margin-top: 5px;
@@ -73,7 +92,14 @@
     padding-bottom: 3px;
 }
 
-/* Borda arredondada das opções do painel*/
+/* Borda quando uma opção do painel é selecionada */
+
+#navigation .tag.selected {
+    border: 1px solid var(--sn-stylekit-passive-color-2);
+    /* insira sua cor personalizada aqui */
+}
+
+/* Cantos arredondados das opções do painel */
 
 #navigation .tag:active,
 #navigation .tag.selected,
@@ -84,24 +110,37 @@
     border-radius: 10px;
 }
 
-/* Borda quando uma opção do painel é selecionada */
-
-#navigation .tag.selected {
-    border: 1px solid var(--sn-stylekit-passive-color-2);
-    /* insira sua cor personalizada aqui */
-}
-
-/* Esconde a borda que fica visível abaixo da barra de pesquisa */
-
-.after\:border-b::after {
-    border-bottom-width: 0px;
-}
-
-/* Cor referente ao número de notas de cada lista */
+/* Cor referente ao número de notas em cada "View" ou "Tag" */
 
 #navigation .tag.selected>.tag-info .count {
     color: var(--sn-stylekit-passive-color-2);
     /* insira sua cor personalizada aqui */
+}
+
+/* Fonte dos textos identificados como "Views" e "Tags" em caixa alta */
+
+#navigation .section-title-bar {
+    text-transform: uppercase;
+}
+
+/* As "Views" e "Tags" ficam com cantos arredondados quando o cursor passa por cima */
+
+button.tag:hover {
+    border-radius: 10px !important;
+}
+
+div.tag:hover {
+    border-radius: 10px !important;
+}
+
+/* Mudança do cursor para "Ponteiro" ao clicar para abrir tags aninhadas */
+
+.cursor-s-resize {
+    cursor: pointer;
+}
+
+.cursor-n-resize {
+    cursor: pointer;
 }
 
 /* Esconde a opção de "Notas favoritas" */
@@ -116,45 +155,6 @@
     display: none !important;
 }
 
-/* Caixa de pesquisa do painel sem espaçamento */
-
-#navigation-content div.px-4 {
-    padding-left: 0rem;
-    padding-right: 0rem;
-}
-
-/* Arredondamento da caixa de pesquisa */
-
-#navigation-content div.px-1 {
-    border-radius: 10px;
-}
-
-/* Fonte dos textos identificados como "Views" e "Tags" em caixa alta */
-
-#navigation .section-title-bar {
-    text-transform: uppercase;
-}
-
-/* Hover sobre as "Views" e "Tags" para ficar com cantos arredondados */
-
-button.tag:hover {
-    border-radius: 10px !important;
-}
-
-div.tag:hover {
-    border-radius: 10px !important;
-}
-
-/* Mudança do cursor para "Ponteiro" nas subtags */
-
-.cursor-s-resize {
-    cursor: pointer;
-}
-
-.cursor-n-resize {
-    cursor: pointer;
-}
-
 /* --------------------------------------------------------------- */
 
 /* 2 - PAINEL CENTRAL */
@@ -165,19 +165,19 @@ div.tag:hover {
     padding: 10px;
 }
 
-/* Esconder linha que separa a caixa de pesquisa da lista de notas */
-
-#items-title-bar.border-b {
-    border-bottom-width: 0px;
-}
-
-/* Arredondamento da caixa de pesquisa */
+/* Cantos arredondados da caixa de pesquisa */
 
 #items-title-bar #items-title-bar-container .px-1 {
     border-radius: 10px;
 }
 
-/* Borda ao redor de cada nota da lista */
+/* Esconde uma linha que separa a caixa de pesquisa da lista de notas */
+
+#items-title-bar.border-b {
+    border-bottom-width: 0px;
+}
+
+/* Borda em cada nota da lista */
 
 #items-column .content-list-item {
     margin-bottom: 10px;
@@ -186,7 +186,7 @@ div.tag:hover {
     /* insira sua cor personalizada aqui */
 }
 
-/* Borda em volta da nota selecionada */
+/* Borda com cor de destaque na nota selecionada */
 
 #notes-scrollable .content-list-item.selected {
     border: 1px solid var(--sn-stylekit-passive-color-2);
@@ -199,13 +199,13 @@ div.tag:hover {
     border-radius: 10px;
 }
 
-/* Cantos arredondados da nota quando faz hover */
+/* Cantos arredondados na nota quando passa o cursor por cima */
 
 #items-column .content-list-item:hover {
     border-radius: 10px;
 }
 
-/* Retirar linha que separa cada nota da lista */
+/* Retira uma linha que separa cada nota da lista */
 
 #items-column .content-list-item .border-b {
     border-bottom-width: 0px;
@@ -250,7 +250,7 @@ div.tag:hover {
     /* Painel esquerdo com espaçamento e bordas arredondadas */
 
     #navigation {
-        margin: 10px !important;
+        margin: 10px 5px 10px 10px !important;
         height: auto !important;
         border-radius: 10px !important;
         border: 1px solid var(--sn-stylekit-border-color) !important;
@@ -260,7 +260,7 @@ div.tag:hover {
     /* Painel central com espaçamento e bordas arredondadas */
 
     #items-column {
-        margin: 10px !important;
+        margin: 10px 5px 10px 5px !important;
         height: auto !important;
         border-radius: 10px !important;
         border: 1px solid var(--sn-stylekit-border-color) !important;
@@ -270,32 +270,10 @@ div.tag:hover {
     /* Painel do editor de notas com espaçamento e bordas arredondadas */
 
     #editor-column {
-        margin: 10px !important;
+        margin: 10px 10px 10px 5px !important;
         height: auto !important;
         border-radius: 10px !important;
         border: 1px solid var(--sn-stylekit-border-color) !important;
         /* insira sua cor personalizada aqui */
-    }
-}
-
-/* --------------------------------------------------------------- */
-
-/* 5 - PERSONALIZAÇÕES DA VERSÃO PARA CELULAR */
-
-/* Observação: não precisa inserir no tema, pois esse BUG foi resolvido na criador de temas. Irei deixar apenas como referência. */
-
-@media screen and (max-width: 768px) {
-
-    /* Cor do background no menu de opções */
-
-    .bg-default {
-        background-color: var(--sn-stylekit-contrast-background-color);
-        /* insira sua cor personalizada aqui */
-    }
-
-    /* Cantos arredendados no menu de opções */
-
-    .rounded-md {
-        border-radius: 10px;
     }
 }
